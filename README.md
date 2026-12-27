@@ -10,7 +10,6 @@
   <img src="https://img.shields.io/badge/React-18-0f5c4d?logo=react&logoColor=white" alt="React 18" />
   <img src="https://img.shields.io/badge/TypeScript-5.6-0f5c4d?logo=typescript&logoColor=white" alt="TypeScript 5.6" />
   <img src="https://img.shields.io/badge/license-MIT%20with%20Commons%20Clause-green" alt="License: MIT with Commons Clause" />
-  <img src="https://github.com/luis-troccoli/freemove/actions/workflows/site.yml/badge.svg" alt="Site" />
   <img src="https://img.shields.io/badge/version-1.0-e8743b" alt="Version 1.0" />
 </p>
 
