@@ -1,0 +1,15 @@
+node_modules/
+dist/
+# Never put keys online
+.env
+.env.*
+*.db
+*.db-*
+*.log
+# Left over from the old server version
+data/
+.DS_Store
+Thumbs.db
+# Settings of one computer
+.claude/
+.vscode/
